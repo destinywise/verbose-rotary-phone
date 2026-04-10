@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #0a66c2;
+      margin-bottom: 20px;
+    }
+
+    p {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    .form-container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    input[type="file"] {
+      border: none;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      background: #0a66c2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #004182;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      background: #222;
+      color: white;
+    }
+
+    @media (max-width: 768px) {
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Student Registration</h1>
+<p>After making payment, fill this form to complete your enrollment.</p>
+
+<div class="form-container">
+  <form onsubmit="submitForm(event)">
+
+    <div class="form-group">
+      <label>Full Name</label>
+      <input type="text" required>
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" required>
+    </div>
+
+    <div class="form-group">
+      <label>Phone Number</label>
+      <input type="tel" required>
+    </div>
+
+    <div class="form-group">
+      <label>Payment Proof (Screenshot)</label>
+      <input type="file" required>
+    </div>
+
+    <button type="submit" class="btn">Submit Registration</button>
+
+  </form>
+</div>
+
+<footer>
+  <p>© 2026 My Web Dev Site</p>
+</footer>
+
+<script>
+  function submitForm(e) {
+    e.preventDefault();
+    alert("Registration successful! ✅\nWe will contact you soon.");
+  }
+</script>
+<a href="register.html" class="btn">I Have Paid – Register Now</a>
+</body>
+</html>

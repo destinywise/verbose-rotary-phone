@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .contact h1 {
+      color: #0a66c2;
+      margin-bottom: 10px;
+      font-size: 2.2rem;
+    }
+
+    .contact p {
+      margin-bottom: 30px;
+      color: #555;
+    }
+
+    /* Form */
+    .form-container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+    }
+
+    .form-group textarea {
+      resize: none;
+      height: 120px;
+    }
+
+    /* Button */
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      background: #0a66c2;
+      color: white;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #004182;
+    }
+
+    /* Contact Info */
+    .info {
+      margin-top: 40px;
+      font-size: 0.95rem;
+      color: #444;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #222;
+      color: white;
+      margin-top: 40px;
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 768px) {
+      .contact h1 {
+        font-size: 1.8rem;
+      }
+
+      .form-container {
+        width: 100%;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Contact Section -->
+<section class="contact">
+  <h1>Contact Me</h1>
+  <p>Have questions? Send me a message.</p>
+
+  <div class="form-container">
+    <form onsubmit="handleSubmit(event)">
+      
+      <div class="form-group">
+        <label>Name</label>
+        <input type="text" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" required>
+      </div>
+
+      <div class="form-group">
+        <label>Message</label>
+        <textarea required></textarea>
+      </div>
+
+      <button class="btn" type="submit">Send Message</button>
+
+    </form>
+  </div>
+
+  <div class="info">
+    <p>Email: Destinywise@email.com</p>
+    <p>Phone: +234 09123589559</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 My Web Dev Site</p>
+</footer>
+
+<script>
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert("Message sent successfully! 🚀");
+  }
+</script>
+
+</body>
+</html>
